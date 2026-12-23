@@ -1,0 +1,205 @@
+[
+ {
+  "install": "build/triflash.cpk"
+ },
+ {
+  "expect_pkg": {
+   "name": "TriFlash Skin",
+   "kind": "skin",
+   "components": 2,
+   "entries": 3
+  }
+ },
+ {
+  "setting": "VFO Count",
+  "value": "3 (A B C)"
+ },
+ {
+  "activate": "TriFlash Skin",
+  "seconds": 2
+ },
+ {
+  "expect_log": "triflash: caratteri 1"
+ },
+ {
+  "expect_pkg": {
+   "name": "TriFlash Skin",
+   "active": true
+  }
+ },
+ {
+  "screenshot": "build/shots/main.png"
+ },
+ {
+  "tool": "set_rf_signal",
+  "args": {
+   "chip": -1,
+   "on": true,
+   "dbm": -80,
+   "freq_mhz": 145.1
+  }
+ },
+ {
+  "wait": 2
+ },
+ {
+  "expect_log": "abc: RX A"
+ },
+ {
+  "screenshot": "build/shots/rx.png"
+ },
+ {
+  "tool": "set_rf_signal",
+  "args": {
+   "chip": -1,
+   "on": false,
+   "dbm": -80,
+   "freq_mhz": 145.1
+  }
+ },
+ {
+  "wait": 1
+ },
+ {
+  "tool": "emulator_status",
+  "expect": "\"led_red_tx\": false"
+ },
+ {
+  "press": "EXIT",
+  "gap": 0.6
+ },
+ {
+  "screenshot": "build/shots/scope.png"
+ },
+ {
+  "press": "EXIT",
+  "gap": 0.6
+ },
+ {
+  "screenshot": "build/shots/info.png"
+ },
+ {
+  "press": "EXIT",
+  "gap": 0.6
+ },
+ {
+  "press": "RIGHT",
+  "times": 2
+ },
+ {
+  "press": "DOWN",
+  "gap": 0.5
+ },
+ {
+  "expect_log": "abc: set 1 k.* = 0"
+ },
+ {
+  "press": "UP",
+  "gap": 0.5
+ },
+ {
+  "expect_log": "abc: set 1 k.* = 0"
+ },
+ {
+  "tool": "key",
+  "args": {
+   "key": "PTT_A",
+   "down": true
+  }
+ },
+ {
+  "wait": 1
+ },
+ {
+  "expect_log": "abc: TX"
+ },
+ {
+  "screenshot": "build/shots/tx.png"
+ },
+ {
+  "tool": "key",
+  "args": {
+   "key": "PTT_A",
+   "down": false
+  }
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "tool": "emulator_status",
+  "expect": "\"led_red_tx\": false"
+ },
+ {
+  "press": "MENU",
+  "gap": 1.2
+ },
+ {
+  "expect_log": "abc menu:"
+ },
+ {
+  "expect_running": true
+ },
+ {
+  "screenshot": "build/shots/menu.png"
+ },
+ {
+  "press": "1",
+  "gap": 1.2
+ },
+ {
+  "expect_log": "abc setup:"
+ },
+ {
+  "press": "8",
+  "gap": 0.8
+ },
+ {
+  "press": "DOWN",
+  "times": 2
+ },
+ {
+  "press": "RIGHT",
+  "gap": 0.6
+ },
+ {
+  "expect_log": "abc setup: set 1.2 = 0"
+ },
+ {
+  "expect_pixel": {
+   "x": 120,
+   "y": 250,
+   "rgb": "#030B22",
+   "within": 1.0
+  }
+ },
+ {
+  "screenshot": "build/shots/colors.png"
+ },
+ {
+  "press": "HASH",
+  "gap": 0.6
+ },
+ {
+  "expect_pixel": {
+   "x": 120,
+   "y": 250,
+   "rgb": "#000000",
+   "within": 1.0
+  }
+ },
+ {
+  "press": "EXIT",
+  "times": 3,
+  "gap": 0.6
+ },
+ {
+  "expect_running": false
+ },
+ {
+  "screenshot": "build/shots/back.png"
+ },
+ {
+  "off": "skin"
+ }
+]

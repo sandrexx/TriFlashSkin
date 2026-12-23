@@ -1,0 +1,51 @@
+{
+ "assets": [
+  {
+   "name": "N38",
+   "type": "font",
+   "ttf": "fonts/BarlowSemiCondensed-SemiBold.ttf",
+   "height": 38,
+   "range": [
+    "0x20-0x20",
+    "0x2D-0x2E",
+    "0x30-0x39"
+   ],
+   "tabular": true
+  },
+  {
+   "name": "I_SET",
+   "type": "img565",
+   "w": 44,
+   "h": 44,
+   "file": "icone/set.rgb565"
+  },
+  {
+   "name": "I_APP",
+   "type": "img565",
+   "w": 44,
+   "h": 44,
+   "file": "icone/app.rgb565"
+  },
+  {
+   "name": "I_RAD",
+   "type": "img565",
+   "w": 44,
+   "h": 44,
+   "file": "icone/rad.rgb565"
+  },
+  {
+   "name": "I_REP",
+   "type": "img565",
+   "w": 44,
+   "h": 44,
+   "file": "icone/rep.rgb565"
+  },
+  {
+   "name": "I_INF",
+   "type": "img565",
+   "w": 44,
+   "h": 44,
+   "file": "icone/inf.rgb565"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+  "name": "TriFlash Skin",
+  "version": "1.0",
+  "author": "IZ8UYT Sandro",
+  "desc": "VFO A, B and C in three equal rows, icon menu and setup",
+  "kind": "skin",
+  "categories": [
+    "skin",
+    "radio"
+  ],
+  "description": "TriFlash Skin shows the VFOs A, B and C in three equal rows: frequency, band, mode, width, squelch, step, signal, shift and tone. Selected row = theme color, green = receiving, red = transmitting. Below: GPS and call sign, the audio spectrum while someone talks, digital call signs (DV Detect). TURN ON: Apps > TriFlash Skin > MENU. LISTEN ON C TOO: Setup > Radio > VFO Count > 3 (A B C). COLORS: 10 themes in Setup > Skin & Layout > Colors, < and > change them at once, # = first theme. KEYS: EXIT = page RADIO, SCOPE, INFO; < > pick a tile, UP / DOWN change it; MENU = icon menu with your apps and the whole Setup; PTT talks on the selected row. Transmitting needs an amateur radio licence. BACK: Apps > Basic Skin > MENU. Source (GPL v3): github.com/sandrexx/TriFlashSkin",
+  "perms": [
+    "tx",
+    "radio",
+    "gps"
+  ],
+  "icon": "icon.png",
+  "icon_style": "color",
+  "icon_fg": "#46C3FF",
+  "icon_bg": "#0C1018",
+  "assets": "build/assets.bin",
+  "components": [
+    {
+      "kind": "skin",
+      "bin": "build/face.bin"
+    },
+    {
+      "kind": "app",
+      "bin": "build/menu.bin"
+    }
+  ],
+  "entries": [
+    {
+      "name": "TriFlash Skin",
+      "comp": 0,
+      "id": 0,
+      "menu": "advanced"
+    },
+    {
+      "name": "Menu",
+      "comp": 1,
+      "id": 0,
+      "screen": "launcher"
+    },
+    {
+      "name": "Setup",
+      "comp": 1,
+      "id": 1,
+      "screen": 1
+    }
+  ],
+  "settings": [
+    {
+      "key": "first_tab",
+      "label": "First page",
+      "type": "enum",
+      "options": [
+        "RADIO",
+        "SCOPE",
+        "INFO"
+      ],
+      "default": 0
+    },
+    {
+      "key": "span",
+      "label": "Scope span",
+      "type": "enum",
+      "options": [
+        "100 kHz",
+        "200 kHz",
+        "500 kHz",
+        "1 MHz",
+        "2 MHz"
+      ],
+      "default": 2
+    },
+    {
+      "key": "colors",
+      "label": "Colors",
+      "type": "enum",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "default": 0
+    }
+  ]
+}

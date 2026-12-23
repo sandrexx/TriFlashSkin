@@ -1,0 +1,96 @@
+{
+ "summary": "TriFlash Skin replaces the main screen: the VFOs A, B and C in three equal rows, an icon menu, the whole Setup and 10 color themes.",
+ "requires": [
+  "CEC Dock on the RT-950 Pro",
+  "an amateur radio licence to transmit",
+  "Setup > Radio > VFO Count = 3 (A B C) to listen on C too",
+  "DV Detect ON for digital call signs"
+ ],
+ "screens": [
+  {
+   "name": "MAIN",
+   "what": "three rows (selected = theme color, green = receiving, red = transmitting), the band with GPS and call sign or the audio spectrum, and the page RADIO, SCOPE or INFO"
+  },
+  {
+   "name": "MENU",
+   "what": "Setup, Apps, Radio, Repeater, About and the apps of the main menu"
+  },
+  {
+   "name": "SETUP",
+   "what": "every setting of the radio, and Skin & Layout"
+  }
+ ],
+ "keys": [
+  {
+   "key": "EXIT",
+   "action": "main screen: next page (RADIO, SCOPE, INFO); elsewhere: back"
+  },
+  {
+   "key": "LEFT / RIGHT",
+   "action": "RADIO: pick a tile; SCOPE: span; Setup: change the value"
+  },
+  {
+   "key": "UP / DOWN",
+   "action": "change the picked tile; without a picked tile: frequency or channel"
+  },
+  {
+   "key": "MENU",
+   "action": "open the icon menu; in the menus: open"
+  },
+  {
+   "key": "#",
+   "action": "Setup: first value"
+  },
+  {
+   "key": "PTT",
+   "action": "talk on the selected row, as the radio always does"
+  }
+ ],
+ "how_to": [
+  {
+   "task": "turn the skin on",
+   "steps": [
+    "open Apps",
+    "pick TriFlash Skin",
+    "press MENU"
+   ]
+  },
+  {
+   "task": "change the colors",
+   "steps": [
+    "MENU > Setup > Skin & Layout > Colors",
+    "press LEFT or RIGHT: the screen changes at once",
+    "EXIT: the choice is saved"
+   ]
+  },
+  {
+   "task": "listen on C too",
+   "steps": [
+    "Setup > Radio > VFO Count",
+    "choose 3 (A B C)"
+   ]
+  },
+  {
+   "task": "go back to the old look",
+   "steps": [
+    "open Apps",
+    "pick Basic Skin",
+    "press MENU"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "A repeater channel says SIMPLEX",
+   "a": "That channel is stored with the same receive and transmit frequency. Store the shift in the channel."
+  },
+  {
+   "q": "A big number is shown as shift",
+   "a": "The VFO has an offset stored. Pick the tile SHIFT and set it to OFF, or choose the right one in Setup > Channel / VFO > Repeater Shift."
+  }
+ ],
+ "limits": [
+  "the text entry window and the Apps list are drawn by the Dock and keep its colors",
+  "on a memory channel the tiles change the stored channel"
+ ]
+}
