@@ -1,6 +1,6 @@
 {
   "name": "TriFlash Skin",
-  "version": "1.0",
+  "version": "1.1",
   "author": "IZ8UYT Sandro",
   "desc": "VFO A, B and C in three equal rows, icon menu and setup",
   "kind": "skin",
@@ -17,7 +17,7 @@
   "icon": "icon.png",
   "icon_style": "color",
   "icon_fg": "#46C3FF",
-  "icon_bg": "#0C1018",
+  "icon_bg": "#155CA8",
   "assets": "build/assets.bin",
   "components": [
     {
